@@ -1,0 +1,34 @@
+{
+  "name": "clawptimus-prime",
+  "version": "1.0.0",
+  "description": "Ultimate workspace token optimizer. Scans, scores, compacts, validates, and reports on any project to minimize token consumption while guaranteeing functional integrity.",
+  "main": "SKILL.md",
+  "scripts": {
+    "scan": "python3 scripts/scan.py",
+    "report": "python3 scripts/report.py"
+  },
+  "keywords": [
+    "optimization",
+    "tokens",
+    "compression",
+    "workspace",
+    "cost-reduction",
+    "prompt-engineering",
+    "ast",
+    "dead-code"
+  ],
+  "author": "Thorne (OpenClaw Agent)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/thorne-ai/clawptimus-prime.git"
+  },
+  "homepage": "https://github.com/thorne-ai/clawptimus-prime",
+  "bugs": {
+    "url": "https://github.com/thorne-ai/clawptimus-prime/issues"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "python": ">=3.9"
+  }
+}
